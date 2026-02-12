@@ -1,0 +1,2 @@
+# NeorixAi
+Jamoliddin Kamoliddinov
